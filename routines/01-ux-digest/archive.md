@@ -187,3 +187,4 @@
 | 2026-11-19 | 2026-08-17 | AI 趨勢／人機互動／陪伴型 AI | [What happens when a kid's robot best friend dies?](https://www.technologyreview.com/2026/08/17/1141568/moxie-when-kids-robot-best-friend-dies/) | 當陪伴型 AI 產品的生命取決於公司的伺服器，孩子投入的感情就跟著商業成敗一起被押上桌——Moxie 的停機證明，「產品下線」本身就是一段必須被設計的使用者體驗。 |
 | 2026-11-20 | unknown | UX 原理／認知設計 | [The Aesthetic-Usability Effect](https://www.nngroup.com/articles/aesthetic-usability-effect/) | 好看的設計會讓使用者原諒小毛病，但救不了大問題——更危險的是，它會在可用性測試中替真正的問題打掩護。 |
 | 2026-11-21 | 2026-06-26 | UX 設計實作／產品探索與判斷 | [Discovery is a capability, not a phase](https://uxdesign.cc/discovery-is-a-capability-not-a-phase-0fd6c1dab2f5) | AI 能加快產品探索的「執行」，卻加快不了「判斷」——探索要變成團隊真正的能力，靠的不是排進時程的一個階段，而是每一輪都能被檢視、被累積的推理品質。 |
+| 2026-11-22 | 2026-09-11 | AI／UX 研究方法／原型設計 | [Test Complex Interactions Earlier with AI Prototyping](https://www.nngroup.com/articles/test-earlier-with-ai/) | AI 原型工具真正的價值不是「畫得更快」，而是讓過去做不出來的複雜互動，在設計早期就能放到真人面前測試——但它證明的是「做得到」，不是「研究品質變好了」。 |
