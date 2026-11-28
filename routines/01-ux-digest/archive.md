@@ -193,3 +193,4 @@
 | 2026-11-25 | 2026-11 | UX 研究方法 | [Qualitative User-Research Methods: An Overview](https://www.nngroup.com/articles/qual-research-methods/) | 選研究方法別從「我會哪一招」開始，而是從「我想回答什麼問題」開始——可用性測試、使用者訪談、田野研究、日記研究各有專長，搞混了就會拿到答非所問的資料。 |
 | 2026-11-26 | 2025-02-18 | UX 設計實作／設計評審 | [How I review design work](https://uxdesign.cc/how-i-review-design-work-6323a06a4932) | 設計評審不該是「主管喜不喜歡」的猜謎遊戲，而是一份團隊共享的「好設計」定義——先替設計找出會失敗的地方，才有資格說它夠好。 |
 | 2026-11-27 | 2026-11-20 | AI × UX／設計流程 | [Can AI Generate Good Designs from Raw User Data?](https://www.nngroup.com/articles/raw-data-vs-synthesized-data/) | 把一大包使用者原始留言直接丟給 AI 做設計，效果明顯不如先由研究員整理成「發現與建議」再餵給它——AI 缺的不是資料，而是詮釋。 |
+| 2026-11-28 | 2025-09-24 | UX 趨勢／設計師職涯 | [7 UX Skills that will be DEAD by 2026: AI will replace them](https://uxplanet.org/ux-skills-extinct-2026-3ab33ba9a7a8) | UX 本身不會滅絕，但「畫靜態線框、丟稿給工程、按表操課做測試、只為平均使用者設計、不懂商業」這些老做法，正在被 AI 和商業現實淘汰。 |
