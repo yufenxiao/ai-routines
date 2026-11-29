@@ -194,3 +194,4 @@
 | 2026-11-26 | 2025-02-18 | UX 設計實作／設計評審 | [How I review design work](https://uxdesign.cc/how-i-review-design-work-6323a06a4932) | 設計評審不該是「主管喜不喜歡」的猜謎遊戲，而是一份團隊共享的「好設計」定義——先替設計找出會失敗的地方，才有資格說它夠好。 |
 | 2026-11-27 | 2026-11-20 | AI × UX／設計流程 | [Can AI Generate Good Designs from Raw User Data?](https://www.nngroup.com/articles/raw-data-vs-synthesized-data/) | 把一大包使用者原始留言直接丟給 AI 做設計，效果明顯不如先由研究員整理成「發現與建議」再餵給它——AI 缺的不是資料，而是詮釋。 |
 | 2026-11-28 | 2025-09-24 | UX 趨勢／設計師職涯 | [7 UX Skills that will be DEAD by 2026: AI will replace them](https://uxplanet.org/ux-skills-extinct-2026-3ab33ba9a7a8) | UX 本身不會滅絕，但「畫靜態線框、丟稿給工程、按表操課做測試、只為平均使用者設計、不懂商業」這些老做法，正在被 AI 和商業現實淘汰。 |
+| 2026-11-29 | 2026-10-26 | AI 趨勢／人機互動／AI 安全與陪伴型 AI | [The focus on AI safety disasters ignores everyday harms](https://www.technologyreview.com/2026/10/26/1147645/the-focus-on-ai-safety-disasters-ignores-everyday-harms/) | AI 安全的討論太愛談「最壞情況」，反而讓情感依賴、思考能力退化這類慢慢發生的日常傷害被晾在一旁——而這些傷害，正是產品設計每天在塑造的東西。 |
