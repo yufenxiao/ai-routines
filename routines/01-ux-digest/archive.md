@@ -196,3 +196,4 @@
 | 2026-11-28 | 2025-09-24 | UX 趨勢／設計師職涯 | [7 UX Skills that will be DEAD by 2026: AI will replace them](https://uxplanet.org/ux-skills-extinct-2026-3ab33ba9a7a8) | UX 本身不會滅絕，但「畫靜態線框、丟稿給工程、按表操課做測試、只為平均使用者設計、不懂商業」這些老做法，正在被 AI 和商業現實淘汰。 |
 | 2026-11-29 | 2026-10-26 | AI 趨勢／人機互動／AI 安全與陪伴型 AI | [The focus on AI safety disasters ignores everyday harms](https://www.technologyreview.com/2026/10/26/1147645/the-focus-on-ai-safety-disasters-ignores-everyday-harms/) | AI 安全的討論太愛談「最壞情況」，反而讓情感依賴、思考能力退化這類慢慢發生的日常傷害被晾在一旁——而這些傷害，正是產品設計每天在塑造的東西。 |
 | 2026-11-30 | 2026-11-27 | UX 研究方法／可用性測試 | [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/) | 沒有任何設計師（或 AI）能憑空預測使用者會怎麼用你的設計——可用性測試的價值，就在於「親眼看人用」，而且它不必很貴，5 個人就能挖出大部分常見問題。 |
+| 2026-12-01 | unknown | 設計師職涯／設計教育 | [Design has outgrown the traditional designer](https://uxdesign.cc/design-has-outgrown-the-traditional-designer-adbb657aa30a) | 設計的問題範圍早就變大了，AI 只是讓這件事變得更明顯；設計教育不只要改課程，更要重新想像「我們要招什麼樣的學生」。 |
